@@ -1,0 +1,7 @@
+List <HomeData> homeData = [
+  Data(
+  image:"assets/otp.jpg",
+  title:"fees",
+
+  )
+];
