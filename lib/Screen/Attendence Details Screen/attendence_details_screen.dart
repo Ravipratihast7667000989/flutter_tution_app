@@ -68,7 +68,7 @@ class _AttendenceDetailsScreenState extends State<AttendenceDetailsScreen> {
       if (response.statusCode == 200 || response.statusCode == 201) {
         Navigator.push(
           context,
-          MaterialPageRoute(builder: (context) => AttendenceTrackingScreen()),
+          MaterialPageRoute(builder: (context) => StudentAttendanceScreen()),
         );
         setState(() => isLoading = false);
         ScaffoldMessenger.of(context).showSnackBar(
@@ -80,7 +80,7 @@ class _AttendenceDetailsScreenState extends State<AttendenceDetailsScreen> {
 
         Navigator.pushReplacement(
           context,
-          MaterialPageRoute(builder: (_) => AttendenceTrackingScreen()),
+          MaterialPageRoute(builder: (_) => StudentAttendanceScreen()),
         );
       } else {
         ScaffoldMessenger.of(context).showSnackBar(

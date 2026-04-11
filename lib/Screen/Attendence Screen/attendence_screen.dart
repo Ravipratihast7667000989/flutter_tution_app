@@ -34,7 +34,7 @@ class AttendenceScreen extends StatelessWidget {
              GestureDetector(
                onTap: (){
                  // action
-                 Navigator.push(context, MaterialPageRoute(builder: (context)=>AttendenceTrackingScreen(),),);
+                 Navigator.push(context, MaterialPageRoute(builder: (context)=>StudentAttendanceScreen(),),);
                },
                child: Container(
                  width: 120.w,

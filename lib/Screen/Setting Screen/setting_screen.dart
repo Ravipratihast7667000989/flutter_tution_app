@@ -300,7 +300,7 @@ class SettingScreen extends StatelessWidget {
                   Navigator.push(
                     context,
                     MaterialPageRoute(
-                      builder: (context) => AttendenceTrackingScreen(),
+                      builder: (context) => StudentAttendanceScreen(),
                     ),
                   );
                 },

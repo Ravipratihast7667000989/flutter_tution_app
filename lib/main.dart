@@ -23,6 +23,7 @@ import 'Screen/Payment Screen/payment_screen.dart';
 import 'Screen/Splash Screen/splash_screen.dart';
 import 'Screen/Student Account Screen/student_account_screen.dart';
 import 'Services/Biometrics services/LoginScreen.dart';
+import 'home1.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -67,7 +68,7 @@ class MyApp extends StatelessWidget {
           child: MaterialApp(
             debugShowCheckedModeBanner: false,
             theme: provider.isDark ? AppTheme.darkTheme : AppTheme.lightTheme,
-            // home: PaymentScreen(),
+            // home: StudentAttendanceScreen(),
             home: token == null || token.isEmpty
                 ? const LoginScreen()
                 : DashboardScreen(token: token),

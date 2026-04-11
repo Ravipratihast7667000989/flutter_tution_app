@@ -1,5 +1,5 @@
 class RestApi {
-  static const String baseUrl = "https://tution-app-4xvj.onrender.com/api/auth";
+  static const String baseUrl = "http://10.188.16.250:5000/api/auth";
 
   static const String login = "$baseUrl/login";
   static const String register = "$baseUrl/register";
